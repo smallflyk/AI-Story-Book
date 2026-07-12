@@ -1,4 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Logo">
-  <rect width="512" height="512" rx="112" fill="#0a0a0a"/>
-  <text x="50%" y="50%" dy="0.04em" text-anchor="middle" dominant-baseline="central" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="300" font-weight="700" fill="#ffffff">S</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e96363"/><stop offset="1" stop-color="#8f72d8"/></linearGradient></defs>
+  <rect width="512" height="512" rx="128" fill="url(#g)"/>
+  <path d="M112 154c55-18 103-5 144 35 41-40 89-53 144-35v224c-55-18-103-5-144 35-41-40-89-53-144-35V154Z" fill="#fff7ed"/>
+  <path d="M256 189v224" fill="none" stroke="#e6d5d0" stroke-width="18"/>
+  <path d="m326 95 10 28 28 10-28 10-10 28-10-28-28-10 28-10 10-28Z" fill="#fff7ed"/>
 </svg>

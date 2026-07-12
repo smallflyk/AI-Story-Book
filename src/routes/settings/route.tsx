@@ -7,6 +7,7 @@ import {
   LayoutDashboard,
   LifeBuoy,
   Receipt,
+  Sparkles,
   User,
 } from 'lucide-react';
 
@@ -22,6 +23,12 @@ export const Route = createFileRoute('/settings')({
 function SettingsLayout() {
   const group = m['common.systems.settings']();
   const navItems = [
+    {
+      href: '/settings/storybooks',
+      label: m['settings.nav.storybooks'](),
+      icon: Sparkles,
+      group,
+    },
     {
       href: '/settings',
       label: m['settings.nav.overview'](),
